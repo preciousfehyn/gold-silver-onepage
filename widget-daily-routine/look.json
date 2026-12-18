@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's routine: 7 blocks by clock time with ticks, done of 7, the next block, reset, days in a row",
+  "asked": "clean, techy and interactive, beautifully organized, dark graphite with one neon accent",
+  "theme": false,
+  "build": "meds",
+  "things": ["day timeline rail", "planner page", "alarm clock", "clipboard checklist", "week strip", "segment display"],
+  "ideas": [
+    {"name": "Day rail", "body": "graphite ground, one horizontal rail of the day, 7 nodes at their clock times, done nodes solid lime", "holds": "place on the rail is the clock time, fill is done", "detail": "no hour numbers on the rail, no glow", "own": false, "ground": "#0E1116 #A3E635 #EEF3E6 #1A2029, dark #0E1116", "type": "default", "rows": "time, ring tick, block name", "fit": 5},
+    {"name": "Segment ring", "body": "graphite ground, one ring cut into 7 segments, done segments solid lime", "holds": "each segment is a block, the count stands in the middle", "detail": "no ticks, no hands", "own": false, "ground": "#0E1116 #A3E635 #EEF3E6 #1A2029, dark #0E1116", "type": "default", "rows": "ring tick, name, time at the end", "fit": 4},
+    {"name": "Block keys", "body": "graphite ground, 7 equal keys in a grid, each a block, done keys solid lime", "holds": "each key is one block with its time", "detail": "no icons on keys", "own": false, "ground": "#0E1116 #A3E635 #EEF3E6 #1A2029, dark #0E1116", "type": "default", "rows": "key with time and name", "fit": 3},
+    {"name": "Calm checklist", "body": "white card, ink text, one green for ticks and the week dots", "holds": "the count leads, dots show the week", "detail": "no object", "own": false, "ground": "#FFFFFF #1E7B34 #111111, dark #111411", "type": "default", "rows": "ring tick, name, time", "fit": 3, "calm": true}
+  ]
+}

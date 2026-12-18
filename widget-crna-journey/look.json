@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "CRNA path: 8 milestones with ticks, steps done of 8, the next step by name",
+  "asked": "clean, techy and interactive, beautifully organized, dark graphite with one neon accent",
+  "theme": false,
+  "build": "trip",
+  "things": ["capnography trace", "patient monitor", "ID badge", "anesthesia record grid", "pulse oximeter", "status board"],
+  "ideas": [
+    {"name": "Monitor trace path", "body": "graphite monitor ground, one cyan vital line of 8 beats, done beats solid", "holds": "each beat is a milestone, solid ones are done", "detail": "no grid lines, no axis numbers", "own": true, "ground": "#0E1116 #22D3EE #E6F1F5 #1A2029, dark #0E1116", "type": "default", "rows": "ring tick, step name, short meta", "fit": 4},
+    {"name": "Status board keys", "body": "graphite ground, 8 square keys in a grid like a status board, done keys solid cyan", "holds": "each key is one milestone, fill is done", "detail": "no labels in capitals, no glow", "own": false, "ground": "#0E1116 #22D3EE #E6F1F5 #1A2029, dark #0E1116", "type": "default", "rows": "key with number and name", "fit": 4},
+    {"name": "Pipeline rail", "body": "graphite ground, one vertical rail with 8 nodes, done nodes solid cyan, the next one ringed", "holds": "node order is the path, fill is done", "detail": "no branches, no arrows", "own": false, "ground": "#0E1116 #22D3EE #E6F1F5 #1A2029, dark #0E1116", "type": "default", "rows": "node on the rail, name, meta", "fit": 5},
+    {"name": "Calm ladder", "body": "white card, ink text, one teal for ticks and a row of 8 dots", "holds": "dots show the 8 steps, the count leads", "detail": "no object", "own": false, "ground": "#FFFFFF #0E7C86 #111111, dark #111417", "type": "default", "rows": "ring tick, name, meta", "fit": 3, "calm": true}
+  ]
+}
