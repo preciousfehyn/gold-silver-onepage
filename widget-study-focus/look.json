@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's study topic, a 25 minute focus timer with start and stop, sessions done today of 4, the week's sessions",
+  "asked": "clean, techy and interactive, beautifully organized, dark graphite with one neon accent",
+  "theme": false,
+  "build": "tea",
+  "things": ["timer dial", "progress bar", "flashcard stack", "textbook spine", "week bars", "desk lamp"],
+  "ideas": [
+    {"name": "Timer dial", "body": "graphite ground, one thick violet ring that drains while a session runs", "holds": "the ring is the time left, 4 pips are today's sessions", "detail": "no ticks on the dial, no hands", "own": false, "ground": "#0E1116 #A78BFA #EEEAF7 #1A2029, dark #0E1116", "type": "default", "rows": "day letter over a bar", "fit": 5},
+    {"name": "Session blocks", "body": "graphite ground, 4 wide blocks in a row, one turns solid violet per session", "holds": "blocks filled are sessions done today, the time leads", "detail": "no numbers on blocks", "own": false, "ground": "#0E1116 #A78BFA #EEEAF7 #1A2029, dark #0E1116", "type": "default", "rows": "weekday and topic", "fit": 4},
+    {"name": "Week bars edge", "body": "graphite ground, 7 violet bars along the bottom edge, today's bar grows", "holds": "each bar is a day's sessions", "detail": "no grid, no axis", "own": false, "ground": "#0E1116 #A78BFA #EEEAF7 #1A2029, dark #0E1116", "type": "default", "rows": "weekday and count", "fit": 3},
+    {"name": "Calm timer", "body": "white card, ink text, one blue for the ring and the week bars", "holds": "the ring is the time left, the count leads", "detail": "no object", "own": false, "ground": "#FFFFFF #2456C9 #111111, dark #101318", "type": "default", "rows": "weekday and count", "fit": 3, "calm": true}
+  ]
+}
